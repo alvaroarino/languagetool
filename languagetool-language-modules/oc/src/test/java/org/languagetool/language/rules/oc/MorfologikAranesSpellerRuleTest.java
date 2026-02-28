@@ -63,5 +63,11 @@ public class MorfologikAranesSpellerRuleTest {
     assertTrue(!exempleSuggestions.contains("dsemple"));
     assertTrue(!exempleSuggestions.contains("ksemple"));
     assertTrue(!exempleSuggestions.contains("semple"));
+
+    assertEquals(0, rule.match(lt.getAnalyzedSentence("aranes")).length);
+    assertEquals(0, rule.match(lt.getAnalyzedSentence("consciencia")).length);
+
+    RuleMatch[] prohibitedMatches = rule.match(lt.getAnalyzedSentence("dsemple"));
+    assertEquals(1, prohibitedMatches.length);
   }
 }

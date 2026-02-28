@@ -254,5 +254,246 @@ Conservative v1 rule set based on official errata and extension notes.
       <example>Eth tèrme corrècte ei d'equivaléncia.</example>
     </rule>
 
+    <rule id="AR_ORTHO_021" name="estèla -> estela">
+      <pattern>
+        <marker>
+          <token>estèla</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>estela</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="estela">Aguest concèpte se ditz <marker>estèla</marker>.</example>
+      <example>Aguest concèpte se ditz estela.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_022" name="superfícia -> superfície">
+      <pattern>
+        <marker>
+          <token>superfícia</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>superfície</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="superfície">Qu'ei ua grana <marker>superfícia</marker>.</example>
+      <example>Qu'ei ua grana superfície.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_023" name="susbtituïr -> substituïr">
+      <pattern>
+        <marker>
+          <token>susbtituïr</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>substituïr</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="substituïr">Cau <marker>susbtituïr</marker> aguest tèxte.</example>
+      <example>Cau substituïr aguest tèxte.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_024" name="ueu -> uèu">
+      <pattern>
+        <marker>
+          <token>ueu</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>uèu</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="uèu">Eth mot corrècte ei <marker>ueu</marker>.</example>
+      <example>Eth mot corrècte ei uèu.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_025" name="estirilizacion -> esterilizacion">
+      <pattern>
+        <marker>
+          <token>estirilizacion</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>esterilizacion</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="esterilizacion">Parlen fòrça d'<marker>estirilizacion</marker>.</example>
+      <example>Parlen fòrça d'esterilizacion.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_026" name="auriòu -> auriò">
+      <pattern>
+        <marker>
+          <token>auriòu</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>auriò</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="auriò">Eth color corrècte ei <marker>auriòu</marker>.</example>
+      <example>Eth color corrècte ei auriò.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_027" name="idea -> idèa">
+      <pattern>
+        <marker>
+          <token>idea</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>idèa</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="idèa">Aguest tèxte conten ua <marker>idea</marker> centrau.</example>
+      <example>Aguest tèxte conten ua idèa centrau.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_028" name="intervier -> entreveir">
+      <pattern>
+        <marker>
+          <token>intervier</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>entreveir</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="entreveir">Ei possible <marker>intervier</marker> era solucion.</example>
+      <example>Ei possible entreveir era solucion.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_029" name="mandariner -> mandarinèr">
+      <pattern>
+        <marker>
+          <token>mandariner</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>mandarinèr</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="mandarinèr">Aguest arber ei un <marker>mandariner</marker>.</example>
+      <example>Aguest arber ei un mandarinèr.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_030" name="orgar -> horgar">
+      <pattern>
+        <marker>
+          <token>orgar</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>horgar</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="horgar">Eth vèrbe corrècte ei <marker>orgar</marker>.</example>
+      <example>Eth vèrbe corrècte ei horgar.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_031" name="piòisha -> piòsha">
+      <pattern>
+        <marker>
+          <token>piòisha</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>piòsha</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="piòsha">Aguest mot se ditz <marker>piòisha</marker>.</example>
+      <example>Aguest mot se ditz piòsha.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_032" name="hurats -> horats">
+      <pattern>
+        <marker>
+          <token>hurats</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>horats</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="horats">Es pantalons son <marker>hurats</marker>.</example>
+      <example>Es pantalons son horats.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_033" name="docil -> dòcil">
+      <pattern>
+        <marker>
+          <token>docil</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>dòcil</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="dòcil">Qu'ei fòrça <marker>docil</marker>.</example>
+      <example>Qu'ei fòrça dòcil.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_034" name="vert -> verd">
+      <pattern>
+        <marker>
+          <token>vert</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>verd</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="verd">Eth color ei <marker>vert</marker>.</example>
+      <example>Eth color ei verd.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_035" name="bilogiques -> biologiques">
+      <pattern>
+        <marker>
+          <token>bilogiques</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>biologiques</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="biologiques">Són estudis <marker>bilogiques</marker>.</example>
+      <example>Són estudis biologiques.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_036" name="detereminada -> determinada">
+      <pattern>
+        <marker>
+          <token>detereminada</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>determinada</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="determinada">Ei ua decision <marker>detereminada</marker>.</example>
+      <example>Ei ua decision determinada.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_037" name="estupafesent -> estupefasent">
+      <pattern>
+        <marker>
+          <token>estupafesent</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>estupefasent</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="estupefasent">Eth resultat siguec <marker>estupafesent</marker>.</example>
+      <example>Eth resultat siguec estupefasent.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_038" name="camerà -> camèra">
+      <pattern>
+        <marker>
+          <token>camerà</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>camèra</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="camèra">Tostemp demore ena <marker>camerà</marker>.</example>
+      <example>Tostemp demore ena camèra.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_039" name="botjen -> botgen">
+      <pattern>
+        <marker>
+          <token>botjen</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>botgen</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="botgen">Es pèces se <marker>botjen</marker> fòrça.</example>
+      <example>Es pèces se botgen fòrça.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_040" name="de usatge -> d'usatge">
+      <pattern>
+        <marker>
+          <token>de</token>
+          <token>usatge</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>d'usatge</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="d'usatge">Ei un objècte <marker>de usatge</marker> quotidian.</example>
+      <example>Ei un objècte d'usatge quotidian.</example>
+    </rule>
+
   </category>
 </rules>

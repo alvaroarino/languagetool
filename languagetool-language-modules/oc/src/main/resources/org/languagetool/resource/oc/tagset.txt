@@ -1,0 +1,119 @@
+Aranés POS tagset reference (oc-ES-aranes)
+===========================================
+
+This file documents the POS/morphology categories to be used for Aranés tagging
+in LanguageTool.
+
+Current status
+--------------
+- There is currently no POS tagger/disambiguator wired for Aranés in LT.
+- This tagset is the normative reference to implement that future tagger.
+
+Primary linguistic sources (provided PDFs)
+------------------------------------------
+- gramatica-aranes.pdf:
+  - 1. Determinants
+  - 2. Substantius e adjectius
+  - 3. Pronòms
+  - 4. Vèrbs
+  - 5. Preposicions
+  - 6. Advèrbis
+  - 7. Conjuncions
+  - 8. Interjeccions
+- 33287-els-vèrbs.pdf:
+  - verbal moods and forms (indicatiu, subjontiu, imperatiu, infinitiu,
+    gerondiu, participi; simples and compausadi)
+- gramatica-def-pags-5.pdf:
+  - morphology/orthography conventions referenced by categories above
+
+Tagset convention
+-----------------
+The computational encoding follows the same FreeLing-style Romance family used
+by LT modules like Catalan and Spanish, adapted to Aranés data.
+
+Core POS families and examples
+------------------------------
+
+1) Determiners (`D...`)
+- Definite article:
+  - `DA0MS0` = article, masculine singular (example: `eth`)
+  - `DA0FS0` = article, feminine singular (example: `era`)
+  - `DA0MP0` = article, masculine plural (example: `es`)
+  - `DA0FP0` = article, feminine plural (example: `es`)
+- Indefinite article:
+  - `DI0MS0` (example: `un`)
+  - `DI0FS0` (example: `ua`)
+  - `DI0MP0` (example: `uns`)
+  - `DI0FP0` (example: `ues`)
+- Other determiners (demonstrative/possessive/indefinite/interrogative/
+  exclamative/numeral) follow standard `D*` family pattern.
+
+2) Nouns (`N...`)
+- Common noun:
+  - `NCMS000` masculine singular
+  - `NCFS000` feminine singular
+  - `NCMP000` masculine plural
+  - `NCFP000` feminine plural
+- Proper noun:
+  - `NP00000`
+
+3) Adjectives (`A...`)
+- Qualifying adjective:
+  - `AQ0MS0`, `AQ0FS0`, `AQ0MP0`, `AQ0FP0`
+- Invariable/form-specific cases follow the same slot model as other LT
+  Romance modules.
+
+4) Pronouns (`P...`)
+- Personal pronouns (strong/weak forms):
+  - `PP1CS000`, `PP2CS000`, `PP3MS000`, `PP3FS000` (representative forms)
+- Relative/interrogative/indefinite pronouns:
+  - `PR...`, `PT...`, `PI...` families by FreeLing-style slots.
+- Aranés-specific adverbial clitics (e.g. `i`, `ne`) are tagged in pronoun/
+  adverbial pronoun families according to their syntactic function.
+
+5) Verbs (`V...`)
+- Main verbs (`VM...`), auxiliaries (`VA...`), semicopular/other families as
+  needed by analyzer output.
+- Modes and non-finite forms (from the verb PDFs/grammar):
+  - Indicative (`...I...`)
+  - Subjunctive (`...S...`)
+  - Imperative (`...M...`)
+  - Infinitive (`...N...`)
+  - Gerund (`...G...`)
+  - Participle (`...P...`)
+- Typical examples:
+  - `VMIP1S0` (indicative present 1st singular)
+  - `VMIP3S0` (indicative present 3rd singular)
+  - `VMN0000` (infinitive)
+  - `VMG0000` (gerund)
+  - `VMP00SM` (participle masculine singular)
+
+6) Adverbs (`R...`)
+- General adverb: `RG`
+- Negative adverb: `RN`
+- Includes adverbs of manner/place/time/affirmation-doubt-negation described
+  in the grammar.
+
+7) Prepositions (`S...`)
+- Simple preposition: `SPS00`
+- Contracted preposition forms are analyzed as token-level contractions mapped
+  to preposition/determiner features in analyzer output.
+
+8) Conjunctions (`C...`)
+- Coordinating conjunction: `CC`
+- Subordinating conjunction: `CS`
+
+9) Interjections (`I`)
+- Interjection family: `I`
+
+10) Numerals / symbols / punctuation
+- Numeral tokens: `Z`
+- Punctuation and symbols follow LT analyzer conventions used in other modules.
+
+Implementation notes for future POS integration
+-----------------------------------------------
+- Keep feature slots compatible with LT Catalan/Spanish module behavior unless
+  Aranés-specific evidence requires divergence.
+- Keep apostrophized clitic forms analyzable with consistent lemma+POS mapping.
+- Once a concrete Aranés tagger is integrated, replace this file with the exact
+  emitted inventory and add real tagged examples per code.

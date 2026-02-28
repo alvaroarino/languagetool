@@ -11,3 +11,6 @@ ampliacion-2023
 covid-19
 mailto
 javascript
+dsemple
+ksemple
+semple
