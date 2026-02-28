@@ -32,8 +32,12 @@ import org.languagetool.rules.UppercaseSentenceStartRule;
 import org.languagetool.rules.WhiteSpaceAtBeginOfParagraph;
 import org.languagetool.rules.WhiteSpaceBeforeParagraphEnd;
 import org.languagetool.rules.spelling.SpellingCheckRule;
+import org.languagetool.tagging.Tagger;
+import org.languagetool.tagging.disambiguation.Disambiguator;
+import org.languagetool.tagging.disambiguation.rules.XmlRuleDisambiguator;
 import org.languagetool.tokenizers.SRXSentenceTokenizer;
 import org.languagetool.tokenizers.SentenceTokenizer;
+import org.languagetool.tagging.oc.AranesTagger;
 
 import java.io.IOException;
 import java.util.Arrays;
@@ -75,6 +79,16 @@ public class Aranes extends Language {
   @Override
   public SentenceTokenizer createDefaultSentenceTokenizer() {
     return new SRXSentenceTokenizer(this);
+  }
+
+  @Override
+  public Tagger createDefaultTagger() {
+    return new AranesTagger();
+  }
+
+  @Override
+  public Disambiguator createDefaultDisambiguator() {
+    return new XmlRuleDisambiguator(this);
   }
 
   @Override

@@ -42,4 +42,14 @@ public class MorfologikAranesSpellerRule extends MorfologikSpellerRule {
   public String getId() {
     return "MORFOLOGIK_RULE_OC";
   }
+
+  @Override
+  protected String getIgnoreFileName() {
+    return "/oc/hunspell/ignore.txt";
+  }
+
+  @Override
+  protected String getProhibitFileName() {
+    return "/oc/hunspell/prohibit.txt";
+  }
 }

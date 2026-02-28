@@ -44,6 +44,7 @@ public class MorfologikAranesSpellerRuleTest {
     assertEquals(0, rule.match(lt.getAnalyzedSentence("aranés")).length);
     assertEquals(0, rule.match(lt.getAnalyzedSentence("consciéncia")).length);
     assertEquals(0, rule.match(lt.getAnalyzedSentence("d'aran")).length);
+    assertEquals(0, rule.match(lt.getAnalyzedSentence("dequipar")).length);
 
     RuleMatch[] accentMatches = rule.match(lt.getAnalyzedSentence("aranéss"));
     assertEquals(1, accentMatches.length);

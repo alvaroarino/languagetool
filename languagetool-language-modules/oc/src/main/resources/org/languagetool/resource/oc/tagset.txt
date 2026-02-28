@@ -6,8 +6,10 @@ in LanguageTool.
 
 Current status
 --------------
-- There is currently no POS tagger/disambiguator wired for Aranés in LT.
-- This tagset is the normative reference to implement that future tagger.
+- A minimal POS tagger is wired for Aranés using `aranes.dict`.
+- A minimal XML disambiguator (`disambiguation.xml`) is enabled.
+- This file remains the normative reference and should be kept aligned with
+  emitted tags as the lexicon grows.
 
 Primary linguistic sources (provided PDFs)
 ------------------------------------------
@@ -110,10 +112,10 @@ Core POS families and examples
 - Numeral tokens: `Z`
 - Punctuation and symbols follow LT analyzer conventions used in other modules.
 
-Implementation notes for future POS integration
------------------------------------------------
+Implementation notes
+--------------------
 - Keep feature slots compatible with LT Catalan/Spanish module behavior unless
   Aranés-specific evidence requires divergence.
 - Keep apostrophized clitic forms analyzable with consistent lemma+POS mapping.
-- Once a concrete Aranés tagger is integrated, replace this file with the exact
-  emitted inventory and add real tagged examples per code.
+- As the dictionary expands, add real tagged examples per code and prune tags
+  that are not emitted in practice.
