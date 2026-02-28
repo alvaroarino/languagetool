@@ -1,0 +1,21 @@
+# Common Aranés words used for basic language identification fallback.
+e
+eth
+era
+es
+ua
+un
+deth
+dera
+des
+en
+aranés
+aran
+val
+aran
+lengua
+qu'
+que
+non
+sè
+mès

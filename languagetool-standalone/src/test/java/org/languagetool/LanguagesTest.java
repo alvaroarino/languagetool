@@ -58,8 +58,15 @@ public class LanguagesTest {
     assertEquals("en-US", Languages.getLanguageForShortCode("EN-US").getShortCodeWithCountryAndVariant());
     assertEquals("en-US", Languages.getLanguageForShortCode("en-US").getShortCodeWithCountryAndVariant());
     assertEquals("de", Languages.getLanguageForShortCode("de").getShortCodeWithCountryAndVariant());
+    assertEquals("oc-ES-aranes", Languages.getLanguageForShortCode("oc").getShortCodeWithCountryAndVariant());
+    assertEquals("oc-ES-aranes", Languages.getLanguageForShortCode("oc-ES").getShortCodeWithCountryAndVariant());
+    assertEquals("oc-ES-aranes", Languages.getLanguageForShortCode("oc-ES-aranes").getShortCodeWithCountryAndVariant());
     try {
       Languages.getLanguageForShortCode("xy");
+      fail();
+    } catch (IllegalArgumentException ignored) {}
+    try {
+      Languages.getLanguageForShortCode("oc-aranes");
       fail();
     } catch (IllegalArgumentException ignored) {}
     try {
@@ -79,6 +86,10 @@ public class LanguagesTest {
     Assert.assertTrue(Languages.isLanguageSupported("de-DE"));
     Assert.assertTrue(Languages.isLanguageSupported("de-DE-x-simple-language"));
     Assert.assertTrue(Languages.isLanguageSupported("de-DE-x-simple-LANGUAGE"));
+    Assert.assertTrue(Languages.isLanguageSupported("oc"));
+    Assert.assertTrue(Languages.isLanguageSupported("oc-ES"));
+    Assert.assertTrue(Languages.isLanguageSupported("oc-ES-aranes"));
+    assertFalse(Languages.isLanguageSupported("oc-aranes"));
     assertFalse(Languages.isLanguageSupported("yy-ZZ"));
     assertFalse(Languages.isLanguageSupported("zz"));
     assertFalse(Languages.isLanguageSupported("somthing totally invalid"));
