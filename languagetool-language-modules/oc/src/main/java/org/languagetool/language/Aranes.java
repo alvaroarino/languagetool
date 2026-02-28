@@ -21,6 +21,7 @@ package org.languagetool.language;
 import org.languagetool.Language;
 import org.languagetool.LanguageMaintainedState;
 import org.languagetool.UserConfig;
+import org.languagetool.language.rules.oc.MorfologikAranesSpellerRule;
 import org.languagetool.rules.CommaWhitespaceRule;
 import org.languagetool.rules.DoublePunctuationRule;
 import org.languagetool.rules.GenericUnpairedBracketsRule;
@@ -30,9 +31,11 @@ import org.languagetool.rules.SentenceWhitespaceRule;
 import org.languagetool.rules.UppercaseSentenceStartRule;
 import org.languagetool.rules.WhiteSpaceAtBeginOfParagraph;
 import org.languagetool.rules.WhiteSpaceBeforeParagraphEnd;
+import org.languagetool.rules.spelling.SpellingCheckRule;
 import org.languagetool.tokenizers.SRXSentenceTokenizer;
 import org.languagetool.tokenizers.SentenceTokenizer;
 
+import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 import java.util.ResourceBundle;
@@ -75,16 +78,22 @@ public class Aranes extends Language {
   }
 
   @Override
-  public List<Rule> getRelevantRules(ResourceBundle messages, UserConfig userConfig, Language motherTongue, List<Language> altLanguages) {
+  public List<Rule> getRelevantRules(ResourceBundle messages, UserConfig userConfig, Language motherTongue, List<Language> altLanguages) throws IOException {
     return Arrays.asList(
       new CommaWhitespaceRule(messages),
       new DoublePunctuationRule(messages),
       new GenericUnpairedBracketsRule(messages),
+      new MorfologikAranesSpellerRule(messages, this, userConfig, altLanguages),
       new UppercaseSentenceStartRule(messages, this),
       new MultipleWhitespaceRule(messages, this),
       new SentenceWhitespaceRule(messages),
       new WhiteSpaceBeforeParagraphEnd(messages, this),
       new WhiteSpaceAtBeginOfParagraph(messages)
     );
+  }
+
+  @Override
+  protected SpellingCheckRule createDefaultSpellingRule(ResourceBundle messages) throws IOException {
+    return new MorfologikAranesSpellerRule(messages, this, null, null);
   }
 }

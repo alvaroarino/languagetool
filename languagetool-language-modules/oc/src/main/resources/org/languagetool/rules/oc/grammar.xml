@@ -1,10 +1,258 @@
 <?xml version="1.0" encoding="utf-8"?>
-<?xml-stylesheet type="text/xsl" href="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/print.xsl" title="Pretty print" ?>
-<?xml-stylesheet type="text/css" href="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/rules.css" title="Easy editing stylesheet" ?>
+<?xml-stylesheet type="text/xsl" href="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/print.xsl" title="Pretty print"?>
+<?xml-stylesheet type="text/css" href="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/rules.css" title="Easy editing stylesheet"?>
 <!--
 Aranés grammar and typo rules for LanguageTool.
-This is intentionally a scaffold file for initial language wiring.
+Conservative v1 rule set based on official errata and extension notes.
 -->
 <rules lang="oc" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-       xsi:noNamespaceSchemaLocation="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/rules.xsd">
+  xsi:noNamespaceSchemaLocation="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/rules.xsd">
+
+  <category id="AR_ORTHOGRAPHY" name="Aranés orthography">
+
+    <rule id="AR_ORTHO_001" name="ampa -> hampa">
+      <pattern>
+        <marker>
+          <token>ampa</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>hampa</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="hampa">Eth vèrbe ei <marker>ampa</marker>.</example>
+      <example>Eth vèrbe ei hampa.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_002" name="jongar -> jonga">
+      <pattern>
+        <marker>
+          <token>jongar</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>jonga</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="jonga">Era forma corrècta ei <marker>jongar</marker>.</example>
+      <example>Era forma corrècta ei jonga.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_003" name="embaishada -> ambaishada">
+      <pattern>
+        <marker>
+          <token>embaishada</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>ambaishada</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="ambaishada">An visitat era <marker>embaishada</marker>.</example>
+      <example>An visitat era ambaishada.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_004" name="conciéncia -> consciéncia">
+      <pattern>
+        <marker>
+          <token>conciéncia</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>consciéncia</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="consciéncia">Parle de <marker>conciéncia</marker> civica.</example>
+      <example>Parle de consciéncia civica.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_005" name="aislanta -> isolanta">
+      <pattern>
+        <marker>
+          <token>aislanta</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>isolanta</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="isolanta">Ei ua capa fòrça <marker>aislanta</marker>.</example>
+      <example>Ei ua capa fòrça isolanta.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_006" name="coriós -> curiós">
+      <pattern>
+        <marker>
+          <token>coriós</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>curiós</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="curiós">Ei fòrça <marker>coriós</marker>.</example>
+      <example>Ei fòrça curiós.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_007" name="consttruccions -> construccions">
+      <pattern>
+        <marker>
+          <token>consttruccions</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>construccions</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="construccions">Agueste libre parle de <marker>consttruccions</marker>.</example>
+      <example>Agueste libre parle de construccions.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_008" name="creatura -> criatura">
+      <pattern>
+        <marker>
+          <token>creatura</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>criatura</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="criatura">Era <marker>creatura</marker> dormís.</example>
+      <example>Era criatura dormís.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_009" name="Canejun -> Canejan">
+      <pattern>
+        <marker>
+          <token>Canejun</token>
+        </marker>
+      </pattern>
+      <message>Toponim recomanat: <suggestion>Canejan</suggestion>.</message>
+      <short>Toponim.</short>
+      <example correction="Canejan">Viui en <marker>Canejun</marker>.</example>
+      <example>Viui en Canejan.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_010" name="depausar -> depaussar">
+      <pattern>
+        <marker>
+          <token>depausar</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>depaussar</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="depaussar">Volem <marker>depausar</marker> era demanda.</example>
+      <example>Volem depaussar era demanda.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_011" name="desaparaeisher -> desaparéisher">
+      <pattern>
+        <marker>
+          <token>desaparaeisher</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>desaparéisher</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="desaparéisher">Non pòt <marker>desaparaeisher</marker> atau.</example>
+      <example>Non pòt desaparéisher atau.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_012" name="drogradicte -> drogadicte">
+      <pattern>
+        <marker>
+          <token>drogradicte</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>drogadicte</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="drogadicte">Eth tèrme corrècte ei <marker>drogradicte</marker>.</example>
+      <example>Eth tèrme corrècte ei drogadicte.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_013" name="eurpeisme -> europeïsme">
+      <pattern>
+        <marker>
+          <token>eurpeisme</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>europeïsme</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="europeïsme">Parlen fòrça d'<marker>eurpeisme</marker>.</example>
+      <example>Parlen fòrça d'europeïsme.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_014" name="Paralizacion -> Paralisacion">
+      <pattern>
+        <marker>
+          <token>Paralizacion</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>Paralisacion</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="Paralisacion">Eth diagnòstic siguec <marker>Paralizacion</marker>.</example>
+      <example>Eth diagnòstic siguec Paralisacion.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_015" name="gost -> gust">
+      <pattern>
+        <marker>
+          <token>gost</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>gust</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="gust">Aguest minjar a fòrça bon <marker>gost</marker>.</example>
+      <example>Aguest minjar a fòrça bon gust.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_016" name="aujam -> aujame">
+      <pattern>
+        <marker>
+          <token>aujam</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>aujame</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="aujame">Eth tèrme corrècte ei <marker>aujam</marker>.</example>
+      <example>Eth tèrme corrècte ei aujame.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_017" name="acion -> accion">
+      <pattern>
+        <marker>
+          <token>acion</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>accion</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="accion">Aguest apartat descriu era <marker>acion</marker>.</example>
+      <example>Aguest apartat descriu era accion.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_018" name="tatjar -> tachar">
+      <pattern>
+        <marker>
+          <token>tatjar</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>tachar</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="tachar">Cal <marker>tatjar</marker> era casa.</example>
+      <example>Cal tachar era casa.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_019" name="d'quipar -> d'equipar">
+      <pattern>
+        <marker>
+          <token>d</token>
+          <token regexp="yes">[’']</token>
+          <token>quipar</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>d'equipar</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="d'equipar">Eth vèrbe corrècte ei <marker>d'quipar</marker>.</example>
+      <example>Eth vèrbe corrècte ei d'equipar.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_020" name="d'quivaléncia -> d'equivaléncia">
+      <pattern>
+        <marker>
+          <token>d</token>
+          <token regexp="yes">[’']</token>
+          <token>quivaléncia</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>d'equivaléncia</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="d'equivaléncia">Eth tèrme corrècte ei <marker>d'quivaléncia</marker>.</example>
+      <example>Eth tèrme corrècte ei d'equivaléncia.</example>
+    </rule>
+
+  </category>
 </rules>

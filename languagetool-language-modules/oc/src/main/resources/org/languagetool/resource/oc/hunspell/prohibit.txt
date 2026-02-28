@@ -1,0 +1,2 @@
+# Known prohibited forms (one token per line).
+# Keep empty unless specific forms must be rejected globally.

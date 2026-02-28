@@ -1,0 +1,13 @@
+# OCR and extraction noise to exclude.
+http
+https
+www
+pdf
+web
+errata-web
+ampliacion-2025
+ampliacion-2024
+ampliacion-2023
+covid-19
+mailto
+javascript

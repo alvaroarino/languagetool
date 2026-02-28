@@ -1,0 +1,2 @@
+# Words to ignore for suggestions (optional, one per line).
+# Keep this list minimal and curated.
