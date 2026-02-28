@@ -495,5 +495,248 @@ Conservative v1 rule set based on official errata and extension notes.
       <example>Ei un objècte d'usatge quotidian.</example>
     </rule>
 
+    <rule id="AR_ORTHO_041" name="focus -> fòcus">
+      <pattern>
+        <marker>
+          <token>focus</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>fòcus</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="fòcus">Eth mot corrècte ei <marker>focus</marker>.</example>
+      <example>Eth mot corrècte ei fòcus.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_042" name="libertad -> libertat">
+      <pattern>
+        <marker>
+          <token>libertad</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>libertat</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="libertat">Defenem era <marker>libertad</marker> personau.</example>
+      <example>Defenem era libertat personau.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_043" name="de un -> d'un">
+      <pattern>
+        <marker>
+          <token>de</token>
+          <token>un</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>d'un</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="d'un">Ei era descripcion <marker>de un</marker> ahèr complèxe.</example>
+      <example>Ei era descripcion d'un ahèr complèxe.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_044" name="sentimet -> sentiment">
+      <pattern>
+        <marker>
+          <token>sentimet</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>sentiment</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="sentiment">Exprimís un <marker>sentimet</marker> fòrça pregond.</example>
+      <example>Exprimís un sentiment fòrça pregond.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_045" name="amna -> anma">
+      <pattern>
+        <marker>
+          <token>amna</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>anma</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="anma">Se parle dera sua <marker>amna</marker> ena òbra.</example>
+      <example>Se parle dera sua anma ena òbra.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_046" name="juliòl -> juriòl">
+      <pattern>
+        <marker>
+          <token>juliòl</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>juriòl</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="juriòl">Vengueràn en mes de <marker>juliòl</marker>.</example>
+      <example>Vengueràn en mes de juriòl.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_047" name="bassiua -> baciua">
+      <pattern>
+        <marker>
+          <token>bassiua</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>baciua</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="baciua">Era forma corrècta ei <marker>bassiua</marker>.</example>
+      <example>Era forma corrècta ei baciua.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_048" name="bassiva -> baciva">
+      <pattern>
+        <marker>
+          <token>bassiva</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>baciva</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="baciva">Era varianta corrècta ei <marker>bassiva</marker>.</example>
+      <example>Era varianta corrècta ei baciva.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_049" name="sección -> seccion">
+      <pattern>
+        <marker>
+          <token>sección</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>seccion</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="seccion">Aguest capítol a ua soleta <marker>sección</marker>.</example>
+      <example>Aguest capítol a ua soleta seccion.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_050" name="especiaumentes -> especiaument">
+      <pattern>
+        <marker>
+          <token>especiaumentes</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>especiaument</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="especiaument">Aguest cas se produsís <marker>especiaumentes</marker> en iuèrn.</example>
+      <example>Aguest cas se produsís especiaument en iuèrn.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_051" name="corbas -> corbàs">
+      <pattern>
+        <marker>
+          <token>corbas</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>corbàs</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="corbàs">Aguest audèth ei un <marker>corbas</marker>.</example>
+      <example>Aguest audèth ei un corbàs.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_052" name="bruscamente -> bruscament">
+      <pattern>
+        <marker>
+          <token>bruscamente</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>bruscament</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="bruscament">Eth procès s'aturèc <marker>bruscamente</marker>.</example>
+      <example>Eth procès s'aturèc bruscament.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_053" name="Apareishér -> Aparéisher">
+      <pattern>
+        <marker>
+          <token>Apareishér</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>Aparéisher</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="Aparéisher">Eth vèrbe corrècte ei <marker>Apareishér</marker>.</example>
+      <example>Eth vèrbe corrècte ei Aparéisher.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_054" name="Lheida -> Lhèida">
+      <pattern>
+        <marker>
+          <token>Lheida</token>
+        </marker>
+      </pattern>
+      <message>Toponim recomanat: <suggestion>Lhèida</suggestion>.</message>
+      <short>Toponim.</short>
+      <example correction="Lhèida">An viatjat tà <marker>Lheida</marker>.</example>
+      <example>An viatjat tà Lhèida.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_055" name="quausevolh -> quaussevolh">
+      <pattern>
+        <marker>
+          <token>quausevolh</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>quaussevolh</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="quaussevolh">Ac pòt hèr <marker>quausevolh</marker> estudiant.</example>
+      <example>Ac pòt hèr quaussevolh estudiant.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_056" name="infloresñcències -> inflorescències">
+      <pattern>
+        <marker>
+          <token>infloresñcències</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>inflorescències</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="inflorescències">S'estudien es <marker>infloresñcències</marker> dera espècia.</example>
+      <example>S'estudien es inflorescències dera espècia.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_057" name="frequent -> freqüent">
+      <pattern>
+        <marker>
+          <token>frequent</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>freqüent</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="freqüent">Ei un error fòrça <marker>frequent</marker>.</example>
+      <example>Ei un error fòrça freqüent.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_058" name="gassi -> gasi">
+      <pattern>
+        <marker>
+          <token>gassi</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>gasi</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="gasi">Eth mot corrècte ei <marker>gassi</marker>.</example>
+      <example>Eth mot corrècte ei gasi.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_059" name="de esguinçar -> d'esguinçar">
+      <pattern>
+        <marker>
+          <token>de</token>
+          <token>esguinçar</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>d'esguinçar</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="d'esguinçar">Ei era accion <marker>de esguinçar</marker> eth ligam.</example>
+      <example>Ei era accion d'esguinçar eth ligam.</example>
+    </rule>
+
+    <rule id="AR_ORTHO_060" name="de esquinçar -> d'esquinçar">
+      <pattern>
+        <marker>
+          <token>de</token>
+          <token>esquinçar</token>
+        </marker>
+      </pattern>
+      <message>Forma ortografica recomanada: <suggestion>d'esquinçar</suggestion>.</message>
+      <short>Errata ortografica.</short>
+      <example correction="d'esquinçar">Parlam era accion <marker>de esquinçar</marker> eth teishut.</example>
+      <example>Parlam era accion d'esquinçar eth teishut.</example>
+    </rule>
+
   </category>
 </rules>
