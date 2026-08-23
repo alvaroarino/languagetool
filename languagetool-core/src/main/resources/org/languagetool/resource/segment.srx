@@ -7232,6 +7232,8 @@
 <languagemap languagepattern="(RU|ru).*" languagerulename="Russian"></languagemap>
 <languagemap languagepattern="(SL|sl).*" languagerulename="Slovenian"></languagemap>
 <languagemap languagepattern="(CA|ca).*" languagerulename="Catalan"></languagemap>
+<!-- Aranese uses the standard Catalan/Occitan-compatible SRX segmentation profile. -->
+<languagemap languagepattern="(OC|oc).*" languagerulename="Catalan"></languagemap>
 <languagemap languagepattern="(ES|es).*" languagerulename="Spanish"></languagemap>
 <languagemap languagepattern="(DE|de).*" languagerulename="German"></languagemap>
 <languagemap languagepattern="(DA|da).*" languagerulename="Danish"></languagemap>

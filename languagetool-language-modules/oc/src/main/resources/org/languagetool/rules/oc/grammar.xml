@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/print.xsl" title="Pretty print"?>
+<?xml-stylesheet type="text/css" href="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/rules.css" title="Easy editing stylesheet"?>
+<!--
+  Aranese grammar and orthography rules for LanguageTool.
+  Copyright (C) 2026 Maladeta Studio
+  SPDX-License-Identifier: LGPL-2.1-or-later
+-->
+<rules lang="oc" xsi:noNamespaceSchemaLocation="../../../../../../../../../languagetool-core/src/main/resources/org/languagetool/rules/rules.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <category id="ARANESE_ARTICLES" name="Articles">
+    <rule id="ER_BEFORE_CONSONANT" name="Use eth before a consonant">
+      <pattern>
+        <marker><token>er</token></marker>
+        <token regexp="yes">[bcdfgjklmnpqrstvwxyzçñ].*</token>
+      </pattern>
+      <message>Abans de consonanta, utilizatz l'article masculin <suggestion>eth</suggestion>.</message>
+      <short>Article masculin davant consonanta.</short>
+      <example correction="Eth"><marker>Er</marker> gojat de Vielha.</example>
+      <example>Er òme d'Arròs.</example>
+    </rule>
+    <rule id="ETH_BEFORE_OME" name="Use er before òme">
+      <pattern>
+        <marker><token>eth</token></marker>
+        <token>òme</token>
+      </pattern>
+      <message>Davant de <match no="2"/>, utilizatz <suggestion>er</suggestion>.</message>
+      <short>Article masculin davant vocau.</short>
+      <example correction="Er"><marker>Eth</marker> òme d'Arròs.</example>
+      <example>Eth uelh ei fòrça sensible.</example>
+    </rule>
+    <rule id="UN_MASCULINE_GOJAT" name="Use un with masculine singular nouns">
+      <pattern>
+        <marker><token>ua</token></marker>
+        <token>gojat</token>
+      </pattern>
+      <message><suggestion>Un</suggestion> ei l'article indefinit masculin singular.</message>
+      <short>Article indefinit masculin.</short>
+      <example correction="Un"><marker>Ua</marker> gojat ven deman.</example>
+      <example>Ua gojata ven deman.</example>
+    </rule>
+    <rule id="ERA_MASCULINE_GOJAT" name="Use eth with gojat">
+      <pattern>
+        <marker><token>era</token></marker>
+        <token>gojat</token>
+      </pattern>
+      <message><suggestion>Eth</suggestion> ei l'article definit masculin singular.</message>
+      <short>Article definit masculin.</short>
+      <example correction="Eth"><marker>Era</marker> gojat de Vielha.</example>
+      <example>Era gojata de Vielha.</example>
+    </rule>
+  </category>
+
+  <category id="ARANESE_ORTHOGRAPHY" name="Ortografia">
+    <rule id="DE_HUSTA_NO_APOSTROPHE" name="Do not apostrophize before husta">
+      <pattern>
+        <marker><token>d</token><token regexp="yes">['’]</token><token>husta</token></marker>
+      </pattern>
+      <message>No apostrofetz <suggestion>de husta</suggestion>.</message>
+      <short>Apòstrof incorrecte davant h.</short>
+      <example correction="de husta">Ua taula <marker>d'husta</marker>.</example>
+      <example>Ua taula de husta.</example>
+    </rule>
+    <rule id="PUNT_VOLAT_ENHILAR" name="Use punt volat in en·hilar">
+      <pattern><marker><token>enhilar</token></marker></pattern>
+      <message>Utilizatz eth punt volat: <suggestion>en·hilar</suggestion>.</message>
+      <short>Punt volat.</short>
+      <example correction="en·hilar">Cau <marker>enhilar</marker> era agulha.</example>
+      <example>Cau en·hilar era agulha.</example>
+    </rule>
+    <rule id="COMPOUND_NUMERAL_DOTZE_E_SET" name="Hyphenate compound numerals">
+      <pattern>
+        <marker><token>dètz</token><token>e</token><token>sèt</token></marker>
+      </pattern>
+      <message>Es numeraus compausats s'escriuen damb jonhents: <suggestion>dètz-e-sèt</suggestion>.</message>
+      <short>Jonhents en numeraus.</short>
+      <example correction="Dètz-e-sèt"><marker>Dètz e sèt</marker> persones an vengut.</example>
+      <example>Dètz-e-sèt persones an vengut.</example>
+    </rule>
+  </category>
+
+  <category id="ARANESE_CLITICS" name="Pronòms atòns">
+    <rule id="INFINITIVE_ENCLITIC_LO" name="Attach lo to an infinitive">
+      <pattern>
+        <marker><token>portar</token><token>lo</token></marker>
+      </pattern>
+      <message>Eth pronòm atòn postpausat s'estaca ath vèrb: <suggestion>portar-lo</suggestion>.</message>
+      <short>Pronòm enclitic.</short>
+      <example correction="portar-lo">Voli <marker>portar lo</marker> deman.</example>
+      <example>Voli portar-lo deman.</example>
+    </rule>
+    <rule id="CLITIC_ORDER_ME_LO" name="Use the Aranese clitic order">
+      <pattern>
+        <marker><token>lo</token><token>me</token><token>da</token></marker>
+      </pattern>
+      <message>En aguesta combinason, eth pronòm de prumèra persona va prumèr: <suggestion>me lo da</suggestion>.</message>
+      <short>Òrde des pronòms atòns.</short>
+      <example correction="Me lo da"><marker>Lo me da</marker> deman.</example>
+      <example>Me lo da deman.</example>
+    </rule>
+  </category>
+
+  <category id="ARANESE_INTERFERENCE" name="Interferéncies lingüistiques" default="off">
+    <rule id="CATALAN_PERIPHRASTIC_PAST" name="Avoid the Catalan periphrastic past">
+      <pattern>
+        <marker><token>va</token><token>dar-li</token></marker>
+      </pattern>
+      <message>En aranés normatiu, emplegatz eth passat simple e eth pronòm proclitic: <suggestion>li dèc</suggestion>.</message>
+      <short>Interferéncia catalana.</short>
+      <example correction="Li dèc"><marker>Va dar-li</marker> era man.</example>
+      <example>Li dèc era man.</example>
+    </rule>
+  </category>
+</rules>

@@ -1,0 +1,13 @@
+# Dictionary properties
+fsa.dict.separator=+
+fsa.dict.encoding=utf-8
+fsa.dict.encoder=prefix
+fsa.dict.speller.locale=oc_ES
+fsa.dict.speller.ignore-numbers=true
+fsa.dict.speller.ignore-all-uppercase=true
+fsa.dict.speller.ignore-camel-case=true
+fsa.dict.speller.ignore-punctuation=true
+fsa.dict.speller.ignore-diacritics=false
+fsa.dict.license=GPL-3.0-or-later AND authorized-derived-data
+fsa.dict.author=Maladeta Studio and Apertium contributors
+fsa.dict.created=2026-08-23

@@ -1,0 +1,2 @@
+# Reviewed additions are generated into oc_ES_aranes.dict. Keep only exceptional
+# words here that should also participate in suggestion generation.

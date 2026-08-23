@@ -1,0 +1,16 @@
+{
+  "apertium_lock": [
+    "repository=https://github.com/apertium/apertium-oci.git",
+    "commit=196df61131076aac05adf872ea2ff2d9cbae954c",
+    "variant=oci@aran",
+    "license=GPL-3.0-or-later"
+  ],
+  "augmentation_revision": "aranes-project-authorized-2026-08-23",
+  "source_counts": {
+    "authorized_dictionary": 9623,
+    "authorized_verbs": 298968,
+    "reviewed_lexicon": 8
+  },
+  "analyses": 308599,
+  "spellings": 263652
+}

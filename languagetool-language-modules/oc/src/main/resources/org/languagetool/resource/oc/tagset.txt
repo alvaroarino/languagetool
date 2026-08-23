@@ -1,0 +1,16 @@
+# Aranese tagset used by AraneseTagger
+#
+# Tags have the form CATEGORY:FEATURE[:FEATURE...]. The generator maps Apertium
+# analyses to this stable LanguageTool-facing vocabulary.
+#
+# N:M|F|MF:SG|PL       noun
+# ADJ:M|F|MF:SG|PL     adjective
+# DET:DEF|INDEF:M|F:SG|PL determiner
+# PRON:PERSON|CLITIC[:...] pronoun
+# V:INF|GER|PP|IND|SUBJ|IMP[:P1|P2|P3][:SG|PL] verb
+# ADV                   adverb
+# PREP                  preposition
+# CONJ                  conjunction
+# NUM                   numeral
+# INTJ                  interjection
+# PROPN                 proper name

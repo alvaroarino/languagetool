@@ -1,0 +1,10 @@
+# Small reviewer-authored foundation needed before the full Apertium export is
+# incorporated. These entries are GPL-3.0-or-later as part of this module.
+eth	eth	DET:M:SG
+era	era	DET:F:SG
+es	es	DET:PL
+er	er	DET:M:SG
+un	un	DET:M:SG
+ua	ua	DET:F:SG
+gojat	gojat	N:M:SG
+gojata	gojata	N:F:SG

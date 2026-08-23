@@ -1,0 +1,4 @@
+repository=https://github.com/apertium/apertium-oci.git
+commit=196df61131076aac05adf872ea2ff2d9cbae954c
+variant=oci@aran
+license=GPL-3.0-or-later
